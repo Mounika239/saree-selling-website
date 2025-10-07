@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #f9f5ef;
+  color: #1e1e1e;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+  background: #f9f5ef;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+
+.logo h1 {
+  color: #991e2d;
+  font-size: 27px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.logo small {
+  font-size: 15px;
+  color: #b48642;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  font-size: 14px;
+}
+
+.dropdown {
+  color: #000;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+nav li::after {
+  content: "▼";
+  font-size: 10px;
+  margin-left: 5px;
+}
+
+/* ---------------- TOP RIGHT ICONS ---------------- */
+.top-right-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-right: 120px;
+  font-size: 19px;
+}
+
+.top-right-icons i {
+  color: #000;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.top-right-icons i:hover {
+  color: #991e2d;
+}
+
+.login-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.login-link:hover {
+  color: #991e2d;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background: url('s18.jpg') no-repeat center/cover;
+  color: #f9f5ef;
+  padding: 6rem 4rem;
+  min-height: 90vh;
+}
+
+.hero-text {
+  max-width: 600px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  text-align: left;
+  margin-left: 80px;
+}
+
+.hero-text h2 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-text button {
+  background: #d1b567;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  margin-top: 2rem;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.hero-text button:hover {
+  background: #c4a954;
+  color: #fff;
+}
+
+/* ---------------- LOGIN MODAL ---------------- */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #f9f5ef;
+  margin: 10% auto;
+  padding: 20px;
+  width: 300px;
+  max-width: 90%;
+  border-radius: 8px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#loginForm label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+#loginForm input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#loginForm button {
+  width: 100%;
+  padding: 10px;
+  background-color: #ccad57;
+  border: none;
+  color: #f9f5ef;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#loginForm button:hover {
+  background-color: #b79745;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 4rem 2rem;
+  }
+
+  .top-right-icons {
+    margin-right: 20px;
+  }
+
+  nav ul {
+    gap: 1rem;
+    font-size: 13px;
+  }
+
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .grid.custom-layout {
+    flex-direction: column;
+  }
+
+  .right-column {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------------- ABOUT US ---------------- */
+/* ----------- ABOUT & PICK SECTION ----------- */
+
+#nextPage {
+  padding: 60px 20px;
+  background-color: #f9f5ef;
+}
+
+.about-banner {
+  text-align: center;
+  background-color: #f8d7f8;
+  padding: 70px;
+  margin-bottom: 20px;
+  margin-top: -20px;
+}
+
+.about-banner h2 {
+  font-size: 27px;
+  font-weight: bold;
+  margin-top: -70px;  /* Move up slightly */
+  margin-bottom: 10px;
+}
+
+.about-banner p{
+  font-size: 19px;
+}
+
+.pick-heading {
+  text-align: center;
+  font-weight: bold;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.pick-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.pick-left img {
+  width: 100%;
+  height: 600px;
+  border-radius: -12px;
+}
+
+.pick-right {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.pick-right .square {
+  aspect-ratio: 4 / 4;
+  background-color: #f0f0f0;
+  border-radius: -10px;
+  overflow: hidden;
+  height: 280px;
+  width: 280px;
+}
+
+.pick-right .square img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pick-right .placeholder {
+  background-color: #e0e0e0;
+}
+
+/* NEW DROPS */
+.new-drops {
+  padding: 60px 30px;
+  background-color: #f9f5ef;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 30px auto;
+}
+
+
+.section-header h2 {
+  flex: 1;
+  text-align: center;
+  font-size: 27px;
+  font-weight: bold;
+  font-family: 'Playfair Display', serif;
+  margin-top: -20px;
+
+}
+
+
+
+.section-header .view-all {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #000;
+}
+
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.product-box {
+  background-color: transparent;  /* remove gray background */
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 3 / 4;
+}
+
+/* Make product images fit the box */
+.product-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: -10px; 
+}
+
+
+
+/* VIDEO SECTION */
+.video-section {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.autoplay-video {
+  width: 600px;   /* Set your fixed width */
+  height: 400px;  /* Set your fixed height */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+
